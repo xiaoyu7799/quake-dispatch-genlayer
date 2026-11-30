@@ -2,10 +2,10 @@ import {readFile} from 'node:fs/promises';
 import {chain,read} from '../scripts/runtime.mjs';
 
 const config=JSON.parse(await readFile(new URL('../deployment.json',import.meta.url)));
-const evidence=JSON.parse(await readFile(new URL('../evidence/live.json',import.meta.url)));
-const examples=evidence.operations;
-const quake=Boolean(examples['open-reviewed']);
-const owner=(quake?examples['open-reviewed']:examples.lock).actor.toLowerCase();
-const reference=process.argv[2] ?? (quake?examples['open-reviewed'].args[0]:examples.lock.args[0]);
+const evidence=JSON.parse(await readFile(new URL('../evidence/verification.json',import.meta.url)));
+const eventId=process.argv[2] ?? evidence.finalizedCases[0]?.event;
+const sample=evidence.finalizedCases.find(record=>record.event===eventId);
+if(!sample) throw new Error('Event ID is not present in the published acceptance evidence');
+const key=sample.owner.toLowerCase()+':'+sample.event;
 await chain();
-console.log(JSON.stringify(await read(config.address,quake?'get_case':'get_draw',[owner+':'+reference]),null,2));
+console.log(JSON.stringify(await read(config.address,'get_case',[key]),null,2));

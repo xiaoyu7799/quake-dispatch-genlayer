@@ -8,9 +8,10 @@ for (const [tag,reason] of Object.entries({
 })) {
  assert.equal(verified.find(x=>x.tag===tag)?.contractError,reason,tag);
 }
-const owner=log.actors[0].toLowerCase();
-const cases=await Promise.all(['us6000m0xl','us7000n7n8'].map(id=>read(log.address,'get_case',[owner+':'+id])));
-assert.deepEqual(cases,[log.snapshots.closed,log.snapshots.below]);
+const cases=await Promise.all(log.finalizedCases.map(record=>
+ read(log.address,'get_case',[record.owner.toLowerCase()+':'+record.event])
+));
+assert.deepEqual(cases,log.finalizedCases);
 const [closed,below]=cases;
 assert.equal(closed.state,'CLOSED');
 assert.equal(below.state,'BELOW_POLICY');

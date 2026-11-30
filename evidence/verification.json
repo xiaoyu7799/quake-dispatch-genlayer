@@ -23,7 +23,8 @@
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
         "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:02:35.758793+00:00"
     },
     {
       "tag": "open-reviewed",
@@ -43,7 +44,8 @@
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
         "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:04:23.068808+00:00"
     },
     {
       "tag": "open-below-policy",
@@ -63,7 +65,8 @@
         "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
         "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:05:02.217055+00:00"
     },
     {
       "tag": "activate-reviewed",
@@ -85,7 +88,8 @@
         "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
         "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
         "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:05:07.408794+00:00"
     },
     {
       "tag": "activate-below-policy",
@@ -107,7 +111,8 @@
         "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
         "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
-      }
+      },
+      "createdAt": "2026-11-30T12:05:43.553470+00:00"
     },
     {
       "tag": "reject-replay",
@@ -128,7 +133,8 @@
         "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
         "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:05:48.335497+00:00"
     },
     {
       "tag": "reject-outsider",
@@ -149,7 +155,8 @@
         "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
         "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:05:48.360383+00:00"
     },
     {
       "tag": "report-access",
@@ -169,7 +176,8 @@
         "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
         "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
         "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
-      }
+      },
+      "createdAt": "2026-11-30T12:06:32.967755+00:00"
     },
     {
       "tag": "report-comms",
@@ -189,7 +197,8 @@
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
         "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
-      }
+      },
+      "createdAt": "2026-11-30T12:06:38.443333+00:00"
     },
     {
       "tag": "return-access",
@@ -209,7 +218,8 @@
         "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
         "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
-      }
+      },
+      "createdAt": "2026-11-30T12:07:16.293657+00:00"
     },
     {
       "tag": "correct-access",
@@ -229,7 +239,8 @@
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
         "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
-      }
+      },
+      "createdAt": "2026-11-30T12:07:57.628804+00:00"
     },
     {
       "tag": "accept-comms",
@@ -249,7 +260,8 @@
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
         "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:08:03.968793+00:00"
     },
     {
       "tag": "reject-stale-review",
@@ -270,7 +282,8 @@
         "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
         "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:08:47.258802+00:00"
     },
     {
       "tag": "accept-access",
@@ -290,7 +303,8 @@
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
         "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
-      }
+      },
+      "createdAt": "2026-11-30T12:09:24.618790+00:00"
     }
   ],
   "finalizedCases": [
