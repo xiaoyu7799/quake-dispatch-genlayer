@@ -1,0 +1,9 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js@2.0.0",
+  "address": "0xC1fDCc326AF8045e5724A5D6864af4AE06213109",
+  "transaction": "0x8dbe93a74ce40c52b16ed77856082a1802cc0ee39d48ad96c524329e0f3a7d40",
+  "sourceSha256": "fb88840b73354f5a5ceccc8cfbade27052dda8f81f4cd9d3626e446e295558a5",
+  "source": "contracts/quake_dispatch.py"
+}
